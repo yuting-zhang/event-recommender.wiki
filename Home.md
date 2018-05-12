@@ -5,3 +5,5 @@ Welcome to the event-recommender wiki!
 [Data Storage](https://github.com/yuting-zhang/event-recommender/wiki/Data-Storage)
 
 [Interface](https://github.com/yuting-zhang/event-recommender/wiki/Interface)
+
+[Data Preprocessing](https://github.com/yuting-zhang/event-recommender/wiki/Data-preprocessing)
