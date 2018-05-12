@@ -7,3 +7,5 @@ Welcome to the event-recommender wiki!
 [Interface](https://github.com/yuting-zhang/event-recommender/wiki/Interface)
 
 [Data Preprocessing](https://github.com/yuting-zhang/event-recommender/wiki/Data-preprocessing)
+
+[Algorithm](https://github.com/yuting-zhang/event-recommender/wiki/Algorithm)
